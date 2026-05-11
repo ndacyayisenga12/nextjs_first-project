@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer components {
+  :root {
+    --color-primary: #2563eb; /* Modern Blue */
+    --color-secondary: #f8fafc; /* Light Gray */
+    --color-accent: #10b981; /* Emerald Green */
+    --color-text: #1f2937; /* Dark Gray */
+    --color-bg: #ffffff; /* White */
+  }
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
